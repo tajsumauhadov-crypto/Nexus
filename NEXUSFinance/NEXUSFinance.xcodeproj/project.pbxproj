@@ -61,7 +61,7 @@
 /* Begin PBXNativeTarget section */
 		E10000000000000000000001 /* NEXUSFinance */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F10000000000000000000002 /* Build configuration list for PBXNativeTarget "NEXUSFinance" */;
+			buildConfigurationList = G10000000000000000000001 /* Build configuration list for target */;
 			buildPhases = (
 				C10000000000000000000003 /* Sources */,
 				C10000000000000000000001 /* Frameworks */,
@@ -90,7 +90,7 @@
 					};
 				};
 			};
-			buildConfigurationList = F10000000000000000000003 /* Build configuration list for PBXProject "NEXUSFinance" */;
+			buildConfigurationList = G10000000000000000000002 /* Build configuration list for project */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -131,7 +131,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		F10000000000000000000001 /* Debug */ = {
+		F10000000000000000000001 /* Target Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -150,7 +150,7 @@
 			name = Debug;
 		};
 
-		F10000000000000000000002 /* Release */ = {
+		F10000000000000000000002 /* Target Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -193,21 +193,21 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		F10000000000000000000003 /* Build configuration list for PBXProject "NEXUSFinance" */ = {
+		G10000000000000000000001 /* Target configuration list */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F10000000000000000000003 /* Project Debug */,
-				F10000000000000000000004 /* Project Release */,
+				F10000000000000000000001 /* Target Debug */,
+				F10000000000000000000002 /* Target Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 
-		F10000000000000000000002 /* Build configuration list for PBXNativeTarget "NEXUSFinance" */ = {
+		G10000000000000000000002 /* Project configuration list */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F10000000000000000000001 /* Debug */,
-				F10000000000000000000002 /* Release */,
+				F10000000000000000000003 /* Project Debug */,
+				F10000000000000000000004 /* Project Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
